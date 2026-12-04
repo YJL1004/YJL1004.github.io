@@ -220,7 +220,7 @@ author_profile: true
       <p class="featured-paper__authors"><strong>Jiali You</strong>, Haoran Li, Jiawen Deng, Wei Li, Yuanyuan He, Fuji Ren</p>
       <p class="featured-paper__venue">Information Fusion 2026 (JCR Q1, IF=15.5)</p>
       <p class="featured-paper__summary">This work introduces a salience-guided counterfactual framework to strengthen multimodal sentiment understanding by focusing on informative cross-modal evidence.</p>
-      <p class="featured-paper__links"><a class="pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S1566253526004653"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
+      <p class="featured-paper__links"><a class="code-link" href="https://github.com/YJL1004/SentiFact"><i class="fab fa-github" aria-hidden="true"></i> Code</a><a class="pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S1566253526004653"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
     </div>
   </article>
 

@@ -126,8 +126,22 @@ author_profile: true
 </style>
 
 <div class="publication-list">
+  <h2>2027</h2>
+  <ul>
+    <li>
+      <p class="publication-title">TS-AGA: Topology-Semantic Synergistic Adaptive Graph Augmentation for social bot detection</p>
+      <p class="publication-authors">Wei Li, Liqun Jiang, Jiawen Deng, Yuanyuan He, <strong>Jiali You</strong>, Fuji Ren</p>
+      <p class="publication-venue">Information Processing &amp; Management 2027, 64(3), 105325 <a class="pdf-link" href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=0svN-4MAAAAJ&amp;sortby=pubdate&amp;citation_for_view=0svN-4MAAAAJ:qxL8FJ1GzNcC"><i class="fas fa-file-alt" aria-hidden="true"></i> Google Scholar</a></p>
+    </li>
+  </ul>
+
   <h2>2026</h2>
   <ul>
+    <li>
+      <p class="publication-title">面向大语言模型的多模态情感时序适配器</p>
+      <p class="publication-authors">黄艳萍，邓佳文，任福继，<strong>游佳莉</strong>，庄岩，刘倩</p>
+      <p class="publication-venue">智能系统学报 2026（网络首发，北大中文核心，CSCD 核心库） <a class="pdf-link" href="https://kns.cnki.net/kcms2/article/abstract?v=12-QoRTU8Teol5UOUSAaLc1XKnlkLW31jA9apmfMnV4zGZs11w4FpbI0EBOZRpmwj7gKzGyoIR8aU_ngRkn_pQbzDS6uk9FpeHer8aKhRqyVvKvNojyzfl6JAOTGS9n-RgiChGq_Na5TAPsjluqyfYi6CDGBTrDvBh7hXgsAeVWwyWFgZZjV8w=="><i class="fas fa-file-alt" aria-hidden="true"></i> CNKI</a></p>
+    </li>
     <li>
       <p class="publication-title">Frequency-aware alignment and modality-aware fusion for multimodal sentiment analysis</p>
       <p class="publication-authors">Jiaming Huang, Yujie Yang, Bingyu Wan, <strong>Jiali You</strong>, Mingfei Zhang, Jiawen Deng, Fuji Ren</p>
@@ -141,7 +155,7 @@ author_profile: true
     <li>
       <p class="publication-title">Salience-Guided Counterfactual Framework for Multimodal Sentiment Analysis</p>
       <p class="publication-authors"><strong>Jiali You</strong>, Haoran Li, Jiawen Deng, Wei Li, Yuanyuan He, Fuji Ren</p>
-      <p class="publication-venue">Information Fusion 2026 (JCR Q1, IF=15.5) <a class="pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S1566253526004653"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
+      <p class="publication-venue">Information Fusion 2026 (JCR Q1, IF=15.5) <a class="code-link" href="https://github.com/YJL1004/SentiFact"><i class="fab fa-github" aria-hidden="true"></i> Code</a> <a class="pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S1566253526004653"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
     </li>
     <li>
       <p class="publication-title">MvP-ECR: Multi-Perspective Emotion-Cause Reasoning for Empathetic Dialogue</p>
