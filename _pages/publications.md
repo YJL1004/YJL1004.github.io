@@ -131,7 +131,7 @@ author_profile: true
     <li>
       <p class="publication-title">TS-AGA: Topology-Semantic Synergistic Adaptive Graph Augmentation for social bot detection</p>
       <p class="publication-authors">Wei Li, Liqun Jiang, Jiawen Deng, Yuanyuan He, <strong>Jiali You</strong>, Fuji Ren</p>
-      <p class="publication-venue">Information Processing &amp; Management 2027, 64(3), 105325 <a class="pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0306457326007156"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
+      <p class="publication-venue">Information Processing &amp; Management 2027, 64(3), 105325 (JCR Q1, IF=8.1) <a class="pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0306457326007156"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
     </li>
   </ul>
 

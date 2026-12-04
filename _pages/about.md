@@ -287,8 +287,8 @@ redirect_from:
 <section id="news" class="home-section">
   <h1><span>&#128293;</span> News</h1>
   <ul>
-    <li><span class="home-section__date">2027.03:</span> <a href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=0svN-4MAAAAJ&amp;sortby=pubdate&amp;citation_for_view=0svN-4MAAAAJ:qxL8FJ1GzNcC">TS-AGA</a> is listed in the March 2027 issue of Information Processing &amp; Management. Congratulations to Wei Li and coauthors!</li>
-    <li><span class="home-section__date">2026.09:</span> <a href="https://kns.cnki.net/kcms2/article/abstract?v=12-QoRTU8Teol5UOUSAaLc1XKnlkLW31jA9apmfMnV4zGZs11w4FpbI0EBOZRpmwj7gKzGyoIR8aU_ngRkn_pQbzDS6uk9FpeHer8aKhRqyVvKvNojyzfl6JAOTGS9n-RgiChGq_Na5TAPsjluqyfYi6CDGBTrDvBh7hXgsAeVWwyWFgZZjV8w==">面向大语言模型的多模态情感时序适配器</a> is available online in 智能系统学报 (PKU Core, CSCD Core). Congratulations to Yanping Huang and coauthors!</li>
+    <li><span class="home-section__date">2027.03:</span> &#127881; &#127881; one paper is scheduled to appear in Information Processing &amp; Management (JCR Q1, IF=8.1). Congratulations to Wei Li and coauthors!</li>
+    <li><span class="home-section__date">2026.09:</span> &#127881; &#127881; one paper is online in 智能系统学报 (PKU Core, CSCD Core). Congratulations to Yanping Huang and coauthors!</li>
     <li><span class="home-section__date">2026.08:</span> &#127881; &#127881; one paper is online in Information Fusion (JCR Q1, IF=15.5). Congratulations to Jiaming Huang and coauthors!</li>
     <li><span class="home-section__date">2026.08:</span> &#127881; &#127881; one paper is online in Computers &amp; Security (JCR Q1, IF=5.4). Congratulations to Wei Li and coauthors!</li>
     <li><span class="home-section__date">2026.07:</span> &#127881; &#127881; one paper is online in Information Fusion (JCR Q1, IF=15.5). Congratulations to Jiali You and coauthors!</li>
@@ -309,7 +309,7 @@ redirect_from:
     <li class="publication-entry">
       <p class="publication-title">TS-AGA: Topology-Semantic Synergistic Adaptive Graph Augmentation for social bot detection</p>
       <p class="publication-authors">Wei Li, Liqun Jiang, Jiawen Deng, Yuanyuan He, <strong>Jiali You</strong>, Fuji Ren</p>
-      <p class="publication-venue">Information Processing &amp; Management 2027, 64(3), 105325 <a class="pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0306457326007156"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
+      <p class="publication-venue">Information Processing &amp; Management 2027, 64(3), 105325 (JCR Q1, IF=8.1) <a class="pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0306457326007156"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
     </li>
   </ul>
 

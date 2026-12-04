@@ -48,12 +48,12 @@ author_profile: true
 <div class="news-archive">
   <h2>2027</h2>
   <ul>
-    <li><span class="home-section__date">2027.03:</span> <a href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=0svN-4MAAAAJ&amp;sortby=pubdate&amp;citation_for_view=0svN-4MAAAAJ:qxL8FJ1GzNcC">TS-AGA</a> is listed in the March 2027 issue of Information Processing &amp; Management. Congratulations to Wei Li and coauthors!</li>
+    <li><span class="home-section__date">2027.03:</span> One paper is scheduled to appear in Information Processing &amp; Management (JCR Q1, IF=8.1). Congratulations to Wei Li and coauthors!</li>
   </ul>
 
   <h2>2026</h2>
   <ul>
-    <li><span class="home-section__date">2026.09:</span> <a href="https://kns.cnki.net/kcms2/article/abstract?v=12-QoRTU8Teol5UOUSAaLc1XKnlkLW31jA9apmfMnV4zGZs11w4FpbI0EBOZRpmwj7gKzGyoIR8aU_ngRkn_pQbzDS6uk9FpeHer8aKhRqyVvKvNojyzfl6JAOTGS9n-RgiChGq_Na5TAPsjluqyfYi6CDGBTrDvBh7hXgsAeVWwyWFgZZjV8w==">面向大语言模型的多模态情感时序适配器</a> is available online in 智能系统学报 (PKU Core, CSCD Core). Congratulations to Yanping Huang and coauthors!</li>
+    <li><span class="home-section__date">2026.09:</span> One paper is online in 智能系统学报 (PKU Core, CSCD Core). Congratulations to Yanping Huang and coauthors!</li>
     <li><span class="home-section__date">2026.08:</span> One paper is online in Information Fusion (JCR Q1, IF=15.5). Congratulations to Jiaming Huang and coauthors!</li>
     <li><span class="home-section__date">2026.08:</span> One paper is online in Computers &amp; Security (JCR Q1, IF=5.4). Congratulations to Wei Li and coauthors!</li>
     <li><span class="home-section__date">2026.07:</span> One paper is online in Information Fusion (JCR Q1, IF=15.5). Congratulations to Jiali You and coauthors!</li>
