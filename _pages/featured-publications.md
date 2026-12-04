@@ -224,6 +224,24 @@ author_profile: true
     </div>
   </article>
 
+  <article class="featured-paper">
+    <div class="featured-paper__visual">
+      <span class="featured-paper__badge">Neurocomputing 2025</span>
+      <ol aria-label="Hierarchical reasoning stages">
+        <li>Identify the topic or aspect</li>
+        <li>Infer the expressed opinion</li>
+        <li>Predict the sentiment</li>
+      </ol>
+    </div>
+    <div class="featured-paper__body">
+      <h3>Hierarchical Reasoning Enhanced Few-Shot Multimodal Sentiment Analysis</h3>
+      <p class="featured-paper__authors"><strong>Jiali You</strong>, Haoran Li, Jiawen Deng, Wei Li, Yuanyuan He, Fuji Ren</p>
+      <p class="featured-paper__venue">Neurocomputing 2025 (JCR Q1, IF=6.5)</p>
+      <p class="featured-paper__summary">This work introduces H2RF-Net, which guides few-shot multimodal sentiment analysis with hierarchical prompts. The model identifies the topic or aspect, infers the expressed opinion, and then predicts sentiment from the image and text.</p>
+      <p class="featured-paper__links"><a class="pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0925231225015553"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
+    </div>
+  </article>
+
   <h2>Multi-view Clustering</h2>
     <article class="featured-paper">
     <div class="featured-paper__visual">
@@ -232,7 +250,7 @@ author_profile: true
     </div>
     <div class="featured-paper__body">
       <h3>LSVC: A lifelong learning approach for stream-view clustering</h3>
-      <p class="featured-paper__authors">Haoran Li, Zhenwen Ren, Yifan Guo, <strong>Jiali You</strong>, Xiaojian You</p>
+      <p class="featured-paper__authors">Haoran Li, Zhenwen Ren, Yulan Guo, <strong>Jiali You</strong>, Xiaojian You</p>
       <p class="featured-paper__venue">IEEE Transactions on Neural Networks and Learning Systems 2024 (JCR Q1, IF=8.9)</p>
       <p class="featured-paper__summary">This study addresses stream-view clustering under evolving views and lifelong learning settings.</p>
       <p class="featured-paper__links"><a class="code-link" href="https://github.com/haoranli50/LSVC"><i class="fab fa-github" aria-hidden="true"></i> Code</a><a class="pdf-link" href="https://doi.org/10.1109/TNNLS.2024.3439394"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></p>
