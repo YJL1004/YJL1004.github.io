@@ -227,11 +227,7 @@ author_profile: true
   <article class="featured-paper">
     <div class="featured-paper__visual">
       <span class="featured-paper__badge">Neurocomputing 2025</span>
-      <ol aria-label="Hierarchical reasoning stages">
-        <li>Identify the topic or aspect</li>
-        <li>Infer the expressed opinion</li>
-        <li>Predict the sentiment</li>
-      </ol>
+      <img class="featured-paper__image" src="/images/H2RF-Net.png" alt="Overview of the H2RF-Net framework">
     </div>
     <div class="featured-paper__body">
       <h3>Hierarchical Reasoning Enhanced Few-Shot Multimodal Sentiment Analysis</h3>
